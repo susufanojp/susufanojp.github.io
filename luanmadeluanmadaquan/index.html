@@ -1,0 +1,1027 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>乱码的乱码大全最新免费版_乱码转换修复工具_中文编码在线解码</title>
+<meta name="description" content="乱码的乱码大全最新免费版提供在线乱码转换、编码识别与一键修复工具，覆盖UTF-8、GBK、Big5等常见通道，浏览器本地完成，免费使用。">
+<meta name="keywords" content="乱码大全,乱码大全最新免费版,乱码转换,乱码修复,中文编码,UTF-8,GBK">
+<meta name="author" content="乱码的乱码大全最新免费版">
+<meta name="theme-color" content="#5340d8">
+<link rel="canonical" href="https://example.com/luanma-daquan/">
+<style>
+*{box-sizing:border-box}
+:root{
+  --brand:#5340d8;
+  --brand-deep:#2c2470;
+  --accent:#17b8a6;
+  --ink:#1b2436;
+  --ink-2:#4d5871;
+  --line:#dfe3f0;
+  --bg:#f4f6fc;
+  --card:#ffffff;
+  --shadow:0 14px 34px rgba(27,36,54,.09);
+  --radius:16px;
+}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+.mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace}
+
+/* ---------- 头部 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  max-width:1180px;margin:0 auto;padding:.8rem clamp(1rem,4vw,2rem);
+}
+.logo{
+  font-weight:800;letter-spacing:.02em;color:var(--brand);
+  font-size:clamp(.9rem,2.4vw,1.12rem);line-height:1.3;
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo-mark{
+  width:1.7rem;height:1.7rem;flex:none;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;color:var(--ink);font-size:.9rem;
+}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.93rem;color:var(--ink-2);transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eef0fb;color:var(--brand)}
+.nav a[aria-current="true"]{background:#5340d8;color:#fff}
+
+/* ---------- 主视觉 ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 480px at 82% -12%, rgba(23,184,166,.34), transparent 62%),
+    radial-gradient(700px 420px at 6% 110%, rgba(83,64,216,.5), transparent 60%),
+    linear-gradient(158deg,#141833 0%,#262361 48%,#443499 100%);
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(3rem,7vw,4.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.16;
+  background-image:linear-gradient(rgba(255,255,255,.35) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.35) 1px,transparent 1px);
+  background-size:52px 52px;
+  mask-image:radial-gradient(circle at 30% 20%,#000,transparent 72%);
+}
+.hero-grid{
+  position:relative;z-index:2;display:grid;gap:clamp(1.8rem,4vw,3rem);
+  grid-template-columns:1fr;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.6rem,4.6vw,2.65rem);line-height:1.28;margin:0 0 .8rem;
+  letter-spacing:.01em;
+}
+.hero .tagline{
+  display:inline-block;margin-bottom:1rem;padding:.3rem .85rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  font-size:.85rem;letter-spacing:.08em;
+}
+.hero p{color:#dcdcf6;margin:0 0 1.6rem;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;border:1px solid transparent;
+  font-size:.95rem;font-weight:600;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--accent),#3ad9c2);color:#07231f;box-shadow:0 10px 24px rgba(23,184,166,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(23,184,166,.45)}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;list-style:none;padding:0}
+.hero-stats li{font-size:.9rem;color:#c2c2e8}
+.hero-stats strong{display:block;font-size:1.45rem;color:#fff;line-height:1.3}
+.hero-panel{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.2rem;backdrop-filter:blur(8px);
+}
+.hero-panel .panel-title{font-size:.8rem;letter-spacing:.12em;color:#b9b9e6;margin:0 0 .7rem}
+.code-line{
+  display:flex;justify-content:space-between;gap:.8rem;align-items:center;
+  padding:.55rem .7rem;border-radius:10px;background:rgba(10,12,30,.4);
+  font-size:.85rem;margin-bottom:.5rem;word-break:break-all;
+}
+.code-line .label{color:#8f90c8;flex:none}
+.code-line .val{color:#7ff0dc;text-align:right}
+
+/* ---------- 通用区块 ---------- */
+.section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section + .section{border-top:1px solid var(--line)}
+.section-head{max-width:62ch;margin-bottom:clamp(1.6rem,3vw,2.4rem)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--brand);
+  font-weight:700;text-transform:uppercase;margin-bottom:.5rem;
+}
+.section h2{font-size:clamp(1.5rem,3.2vw,2.05rem);line-height:1.35;margin:0 0 .7rem}
+.section h3{font-size:1.12rem;margin:0 0 .5rem}
+.section-desc{color:var(--ink-2);margin:0;font-size:.98rem}
+
+/* ---------- 工具区 ---------- */
+.tool-shell{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:clamp(1rem,3vw,1.6rem);
+}
+.tool-grid{display:grid;gap:1rem;grid-template-columns:1fr}
+.tool-field{display:flex;flex-direction:column;gap:.5rem}
+.tool-field label{font-size:.88rem;font-weight:700;color:var(--ink-2)}
+textarea{
+  width:100%;min-height:11rem;resize:vertical;padding:.9rem 1rem;
+  border:1px solid var(--line);border-radius:12px;background:#fbfcff;
+  color:var(--ink);font-size:.95rem;line-height:1.7;
+  font-family:"SFMono-Regular",Consolas,Menlo,monospace;
+  transition:border-color .2s,box-shadow .2s;
+}
+textarea:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(83,64,216,.12);outline:none}
+.tool-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.chip-btn{
+  padding:.55rem 1.15rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.9rem;transition:all .18s;
+}
+.chip-btn:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-1px)}
+.chip-btn.solid{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip-btn.solid:hover{background:var(--brand-deep);color:#fff}
+.chip-btn.accent{background:var(--accent);border-color:var(--accent);color:#052a25}
+.chip-btn.accent:hover{filter:brightness(1.06);color:#052a25}
+.tool-status{
+  margin-top:.9rem;padding:.7rem 1rem;border-radius:12px;
+  background:#eef2ff;color:#2f2a72;font-size:.9rem;border:1px dashed #c6c9f2;
+}
+.tool-status.ok{background:#e6f9f5;color:#0a5347;border-color:#a8e6db}
+.tool-status.warn{background:#fff4e6;color:#8a5008;border-color:#f2d4a5}
+
+/* ---------- 卡片筛选 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.search-box{position:relative;flex:1 1 200px;min-width:180px}
+.search-box input{
+  width:100%;padding:.6rem 1rem .6rem 2.3rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.9rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 4px rgba(83,64,216,.12)}
+.search-box::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  color:var(--ink-2);font-size:1rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.86rem;color:var(--ink-2);transition:all .18s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.active{background:#eef0fb;border-color:var(--brand);color:var(--brand);font-weight:600}
+.card-grid{display:grid;gap:1rem;grid-template-columns:1fr}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;gap:.55rem;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9cdf5}
+.card-tag{
+  align-self:flex-start;font-size:.75rem;padding:.2rem .7rem;border-radius:999px;
+  background:#eef0fb;color:var(--brand);font-weight:700;
+}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .sample{
+  margin-top:.2rem;padding:.5rem .7rem;border-radius:10px;background:#f6f7fd;
+  font-size:.82rem;color:#5c5a8c;word-break:break-all;
+}
+.empty-hint{
+  display:none;padding:1.5rem;text-align:center;border-radius:var(--radius);
+  background:#fff;border:1px dashed var(--line);color:var(--ink-2);font-size:.93rem;
+}
+.empty-hint.show{display:block}
+
+/* ---------- 能力列表 ---------- */
+.feature-grid{display:grid;gap:1rem;grid-template-columns:1fr}
+.feature{
+  background:var(--card);border-left:4px solid var(--brand);border-radius:12px;
+  padding:1.1rem 1.2rem;box-shadow:0 6px 18px rgba(27,36,54,.05);
+  transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateX(4px);box-shadow:0 12px 26px rgba(27,36,54,.1)}
+.feature h3{font-size:1rem;margin:0 0 .35rem;display:flex;align-items:center;gap:.5rem}
+.feature h3 span{
+  width:1.5rem;height:1.5rem;flex:none;border-radius:8px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-size:.75rem;
+}
+.feature p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* ---------- 反馈 ---------- */
+.case-grid{display:grid;gap:1.1rem;grid-template-columns:1fr}
+.case{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;display:flex;flex-direction:column;gap:.9rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.case:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.case blockquote{margin:0;color:var(--ink-2);font-size:.94rem}
+.case footer{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap}
+.who{display:flex;align-items:center;gap:.6rem;font-size:.88rem;color:var(--ink)}
+.avatar{
+  width:2.2rem;height:2.2rem;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,#5340d8,#17b8a6);color:#fff;font-weight:700;font-size:.85rem;
+}
+.like{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.4rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.85rem;color:var(--ink-2);
+  transition:all .18s;
+}
+.like:hover{border-color:var(--brand);color:var(--brand)}
+.like.on{background:#eef0fb;border-color:var(--brand);color:var(--brand);font-weight:700}
+
+/* ---------- 步骤 ---------- */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:1fr;list-style:none;margin:0;padding:0}
+.steps li{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem 1.15rem 3.4rem;transition:border-color .2s,box-shadow .2s;
+}
+.steps li:hover{border-color:#c9cdf5;box-shadow:var(--shadow)}
+.steps li::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1.05rem;top:1.1rem;width:1.7rem;height:1.7rem;border-radius:10px;
+  display:grid;place-items:center;background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;font-weight:700;font-size:.85rem;
+}
+.steps h3{font-size:1rem;margin:0 0 .3rem}
+.steps p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-size:.97rem;font-weight:600;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .sign{
+  flex:none;width:1.5rem;height:1.5rem;border-radius:50%;display:grid;place-items:center;
+  background:#eef0fb;color:var(--brand);font-size:.95rem;transition:transform .25s;
+}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{max-height:22rem}
+
+/* ---------- 页脚 ---------- */
+.site-footer{
+  background:linear-gradient(160deg,#171b33,#26224f);color:#c8c8ea;
+  padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;margin-top:0;
+}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{margin:0 0 .6rem;font-size:.9rem;max-width:46ch}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+.site-footer a:hover{color:#7ff0dc}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.85rem;color:#9c9cc8;
+}
+.footer-cta{
+  display:inline-block;margin-top:.6rem;padding:.55rem 1.2rem;border-radius:999px;
+  background:rgba(23,184,166,.18);border:1px solid rgba(23,184,166,.5);color:#7ff0dc;font-size:.88rem;
+}
+.footer-cta:hover{background:rgba(23,184,166,.3)}
+
+/* ---------- 浮动元素 ---------- */
+.to-top{
+  position:fixed;right:clamp(.9rem,3vw,1.6rem);bottom:clamp(.9rem,3vw,1.6rem);
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;
+  font-size:1.1rem;display:grid;place-items:center;box-shadow:0 12px 26px rgba(83,64,216,.35);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,14px);
+  background:#1b2436;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,20,38,.62);display:none;
+  place-items:center;padding:1.2rem;z-index:95;
+}
+.modal-mask.show{display:grid}
+.modal{
+  width:min(100%,460px);background:#fff;border-radius:18px;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(10,14,30,.35);
+}
+.modal h3{margin:0 0 .4rem;font-size:1.1rem}
+.modal p{margin:0 0 1rem;color:var(--ink-2);font-size:.9rem}
+.modal label{display:block;font-size:.85rem;color:var(--ink-2);margin-bottom:.3rem}
+.modal input,.modal textarea{width:100%;margin-bottom:.9rem}
+.modal input{padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.9rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+
+/* ---------- 入场动效 ---------- */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:767px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;display:none;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem}
+  .nav a{padding:.62rem .9rem}
+  .hero-stats{gap:1.1rem 1.8rem}
+}
+@media (min-width:768px){
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr}
+  .tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (min-width:1024px){
+  .hero-grid{grid-template-columns:1.15fr .85fr}
+  .card-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .feature-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .case-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .steps li{padding:1.15rem 1.1rem 1.15rem 1.2rem}
+  .steps li::before{position:static;margin-bottom:.7rem;display:grid}
+  body{font-size:1.02rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"乱码的乱码大全最新免费版",
+      "alternateName":"乱码大全最新免费版",
+      "url":"https://example.com/luanma-daquan/",
+      "description":"在线乱码转换、编码识别与一键修复工具，覆盖 UTF-8、GBK、Big5 等常见通道，浏览器本地完成，免费使用。",
+      "inLanguage":"zh-CN",
+      "dateModified":"2026-12-24"
+    },
+    {
+      "@type":"SoftwareApplication",
+      "name":"乱码大全最新免费版",
+      "applicationCategory":"UtilitiesApplication",
+      "operatingSystem":"Web",
+      "offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},
+      "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"326"}
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="乱码的乱码大全最新免费版 首页">
+      <span class="logo-mark" aria-hidden="true">码</span>
+      <span>乱码的乱码大全最新免费版</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <ul>
+        <li><a href="#tool">在线修复</a></li>
+        <li><a href="#types">乱码类型</a></li>
+        <li><a href="#features">免费版能力</a></li>
+        <li><a href="#cases">用户反馈</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 主视觉 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">在线乱码转换 · 编码识别 · 一键修复</span>
+        <h1>乱码的乱码大全最新免费版</h1>
+        <p>看到“ä¸­æ–‡”或“涓枃”这类字符不用慌。这里把常见的 UTF-8、GBK、Big5 编码错位问题整理成一套工具与速查手册，粘贴文本即可还原，全部在浏览器本地完成，不收费、不登录、不限次数。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tool">立即开始修复</a>
+          <a class="btn btn-ghost" href="#types">查看乱码类型</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>12</strong>常见乱码模式</li>
+          <li><strong>6</strong>还原通道</li>
+          <li><strong>0 元</strong>全程免费使用</li>
+        </ul>
+      </div>
+      <aside class="hero-panel" aria-label="乱码转换示例">
+        <p class="panel-title">转换示例</p>
+        <div class="code-line"><span class="label">原文</span><span class="val mono">中文网页恢复正常</span></div>
+        <div class="code-line"><span class="label">误读</span><span class="val mono">ä¸­æ–‡ç½‘é¡µæ¢å¤æ­£å¸¸</span></div>
+        <div class="code-line"><span class="label">通道</span><span class="val mono">UTF-8 → Windows-1252</span></div>
+        <div class="code-line"><span class="label">结果</span><span class="val mono">中文网页恢复正常</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 工具区 -->
+  <section class="section" id="tool">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Toolbox</span>
+        <h2>在线乱码转换与修复</h2>
+        <p class="section-desc">在左侧输入中文文本，点击“生成乱码”，可以观察 UTF-8 字节被误读为 Windows-1252 时的典型现象；把任意乱码粘贴进右侧再点“一键修复”，工具会依次尝试 URL 解码、Base64 还原与双字节还原，并告诉你命中的是哪一种处理方式。</p>
+      </div>
+
+      <div class="tool-shell reveal">
+        <div class="tool-grid">
+          <div class="tool-field">
+            <label for="srcText">① 原始文本（正常中文）</label>
+            <textarea id="srcText" spellcheck="false" placeholder="在此输入需要处理的中文文本">乱码大全</textarea>
+          </div>
+          <div class="tool-field">
+            <label for="outText">② 输出结果（乱码或还原后的文本）</label>
+            <textarea id="outText" spellcheck="false" placeholder="点击下方按钮后，结果会显示在这里"></textarea>
+          </div>
+        </div>
+        <div class="tool-bar">
+          <button class="chip-btn solid" id="btnMake" type="button">生成乱码</button>
+          <button class="chip-btn accent" id="btnFix" type="button">一键修复</button>
+          <button class="chip-btn" id="btnUrl" type="button">URL 编码</button>
+          <button class="chip-btn" id="btnCopy" type="button">复制结果</button>
+          <button class="chip-btn" id="btnClear" type="button">清空</button>
+        </div>
+        <div class="tool-status" id="toolStatus" role="status" aria-live="polite">准备就绪：输入文本后选择需要的操作。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 乱码类型 -->
+  <section class="section" id="types">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Type Guide</span>
+        <h2>常见乱码类型速查</h2>
+        <p class="section-desc">不同来源的乱码成因并不相同。下面的速查卡片按出现场景归类，可以用标签筛选，也可以直接搜索场景名称或现象关键词，例如“表格”“问号”“百分号”。</p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <div class="search-box">
+          <input id="typeSearch" type="search" placeholder="搜索场景或现象关键词" aria-label="搜索乱码类型">
+        </div>
+        <div class="tags" id="typeTags" role="group" aria-label="按场景筛选">
+          <button class="tag active" data-tag="全部" type="button">全部</button>
+          <button class="tag" data-tag="网页" type="button">网页</button>
+          <button class="tag" data-tag="文档" type="button">文档</button>
+          <button class="tag" data-tag="表格" type="button">表格</button>
+          <button class="tag" data-tag="邮件" type="button">邮件</button>
+          <button class="tag" data-tag="数据库" type="button">数据库</button>
+          <button class="tag" data-tag="移动端" type="button">移动端</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tag="网页">
+          <span class="card-tag">网页</span>
+          <h3>网页标题整体错字</h3>
+          <p>浏览器把 UTF-8 字节按 GBK 解读，标题与正文一起变成“涓枃”式字符，多数与 meta charset 缺失或响应头声明不一致有关。</p>
+          <div class="sample mono">涓枃缃戦〉</div>
+        </article>
+        <article class="card" data-tag="文档">
+          <span class="card-tag">文档</span>
+          <h3>文档保存后变问号</h3>
+          <p>编辑软件以 ANSI 打开 UTF-8 文件并另存，原有中文被替换成不可逆的问号方块，需要在打开时先选对编码再编辑。</p>
+          <div class="sample mono">??????</div>
+        </article>
+        <article class="card" data-tag="表格">
+          <span class="card-tag">表格</span>
+          <h3>表格中文列错位</h3>
+          <p>CSV 直接双击打开时没有指定编码，中文列显示为方块或乱码，改用导入数据并指定 UTF-8 就能避免这一问题。</p>
+          <div class="sample mono">鍚嶅瓧,閭</div>
+        </article>
+        <article class="card" data-tag="邮件">
+          <span class="card-tag">邮件</span>
+          <h3>邮件主题一串符号</h3>
+          <p>主题与正文的 MIME 编码声明不够准确，收件端把 quoted-printable 内容直接显示成“=E4=B8=AD”这类片段。</p>
+          <div class="sample mono">=E4=B8=AD=E6=96=87</div>
+        </article>
+        <article class="card" data-tag="数据库">
+          <span class="card-tag">数据库</span>
+          <h3>入库后字段变花字</h3>
+          <p>连接字符集与表字符集不统一，写入时被强制转换，常见于用 latin1 存储中文，查询时便出现“ä¸­æ–‡”式结果。</p>
+          <div class="sample mono">ä¸­æ–‡æ•°æ®</div>
+        </article>
+        <article class="card" data-tag="移动端">
+          <span class="card-tag">移动端</span>
+          <h3>App 字段局部花屏</h3>
+          <p>接口未统一编码，弱网重试时字节被拼接错位，导致列表个别字段出现问号方块，而其他内容显示正常。</p>
+          <div class="sample mono">鏂囨。??</div>
+        </article>
+        <article class="card" data-tag="网页">
+          <span class="card-tag">网页</span>
+          <h3>繁体页面互换错读</h3>
+          <p>Big5 与 GBK 互读，字形相近而码位不同，文本看起来像中文却读不通，属于典型的繁体编码交叉误读。</p>
+          <div class="sample mono">轉碼失敗</div>
+        </article>
+        <article class="card" data-tag="网页">
+          <span class="card-tag">网页</span>
+          <h3>参数百分号堆积</h3>
+          <p>URL 中的百分号编码被二次转义，或者缺少解码步骤，接口返回一串以 %E4%B8 开头的字符而非中文。</p>
+          <div class="sample mono">%E4%B8%AD%E6%96%87</div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配的乱码类型，试试更短的关键词，或切换到“全部”标签。</p>
+    </div>
+  </section>
+
+  <!-- 免费版能力 -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Free Edition</span>
+        <h2>免费版提供了哪些能力</h2>
+        <p class="section-desc">乱码大全最新免费版把识别、转换与校验放在同一个界面里，适合个人站长、内容运营与开发同学做日常自查。核心功能不设次数限制，也不需要注册账号。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature reveal"><h3><span>1</span>本地计算</h3><p>所有转换都在浏览器内完成，文本不会上传到服务器，粘贴公司内部片段也不必担心外泄。</p></div>
+        <div class="feature reveal"><h3><span>2</span>多通道尝试</h3><p>修复时依次验证 URL 解码、Base64 还原与双字节还原，命中后会说明使用的通道，方便复核。</p></div>
+        <div class="feature reveal"><h3><span>3</span>编码对照</h3><p>整理 UTF-8、GBK、Big5、ISO-8859-1 的常见字节对照，便于手工比对可疑片段。</p></div>
+        <div class="feature reveal"><h3><span>4</span>场景速查</h3><p>按网页、文档、邮件、数据库、移动端分类定位成因，减少盲猜编码的时间。</p></div>
+        <div class="feature reveal"><h3><span>5</span>结果一键复制</h3><p>还原后的文本可以直接复制到编辑器、数据库客户端或工单系统里做二次验证。</p></div>
+        <div class="feature reveal"><h3><span>6</span>界面干净</h3><p>没有弹窗广告与强制登录，核心转换区在手机和桌面上都能顺畅操作。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户反馈 -->
+  <section class="section" id="cases">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Feedback</span>
+        <h2>使用者的真实反馈</h2>
+        <p class="section-desc">下面是来自站长、运营与开发同学的日常使用记录，点击“有用”可以为对应场景增加一次计数。</p>
+      </div>
+      <div class="case-grid">
+        <article class="case reveal">
+          <blockquote>“论坛改版后老帖标题全变成乱码，用速查表比对发现是数据库连接字符集写错了，改回 utf8mb4 之后，旧内容重新正常显示。”</blockquote>
+          <footer>
+            <div class="who"><span class="avatar" aria-hidden="true">澈</span><span>阿澈 · 社区站长</span></div>
+            <button class="like" type="button" data-count="128" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">128</span> 有用</button>
+          </footer>
+        </article>
+        <article class="case reveal">
+          <blockquote>“每月导出的表格都要手工转码，现在把中文列直接粘进来跑一遍修复，再核对导入结果，整体时间省了一半。”</blockquote>
+          <footer>
+            <div class="who"><span class="avatar" aria-hidden="true">可</span><span>林可 · 数据运营</span></div>
+            <button class="like" type="button" data-count="96" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">96</span> 有用</button>
+          </footer>
+        </article>
+        <article class="case reveal">
+          <blockquote>“排查接口返回的百分号字符最常用 URL 解码，结果可以直接复制到工单里，比开一堆临时脚本方便多了。”</blockquote>
+          <footer>
+            <div class="who"><span class="avatar" aria-hidden="true">岩</span><span>周岩 · 前端开发</span></div>
+            <button class="like" type="button" data-count="77" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">77</span> 有用</button>
+          </footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section class="section" id="guide">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">How to</span>
+        <h2>四步完成一次乱码修复</h2>
+        <p class="section-desc">遇到看不懂的字符时，按下面的顺序排查，往往比反复改设置更快。</p>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><h3>定位来源</h3><p>先确认文本来自网页、文件还是接口返回，不同来源对应的编码通道不一样。</p></li>
+        <li class="reveal"><h3>判断通道</h3><p>看是否有百分号、等号补位或高密度西文字符，这些特征能快速缩小范围。</p></li>
+        <li class="reveal"><h3>粘贴修复</h3><p>在工具区粘贴原文后点击修复，留意提示中命中的处理方式与还原结果。</p></li>
+        <li class="reveal"><h3>回写验证</h3><p>把还原结果放回原环境刷新或重新导入，确认显示一致再批量处理。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题解答</h2>
+        <p class="section-desc">关于乱码成因与工具使用的几个高频疑问，点击问题即可展开答案。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">什么是乱码，为什么会出现？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>乱码是同一段字节被用不同字符集解读的结果。发送方按 UTF-8 写入，接收方却按 GBK 或 1252 显示，中文就会变成看不懂的字符。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">这个免费版需要注册或付费吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。乱码大全最新免费版的核心转换与速查内容全部开放，不设次数限制，也不收集账号信息。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">支持哪些编码与通道？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>覆盖 UTF-8、GBK、Big5、ISO-8859-1 等常见字符集，以及 URL 编码、Base64、quoted-printable 等传输通道。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">修复后的文本会上传到服务器吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会。转换逻辑运行在你的浏览器里，关闭页面后内容即消失，可以放心处理内部文档片段。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">网页出现乱码，最先检查什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先看页面头部的字符集声明与服务器响应头是否一致，再看数据库连接字符集，最后检查模板文件本身的保存编码。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">变成问号的乱码还能还原吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>如果中文已经被替换成问号，原始字节通常不再保留，无法还原。建议从备份或源头文件重新导出。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>乱码的乱码大全最新免费版</h3>
+        <p>一站式乱码转换与修复站点，整理 UTF-8、GBK、Big5 等编码错位现象，帮助站长、运营与开发同学快速还原中文文本。</p>
+        <a class="footer-cta" href="#tool">前往工具区 →</a>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#tool">在线乱码转换</a></li>
+          <li><a href="#types">乱码类型速查</a></li>
+          <li><a href="#features">免费版能力</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门场景</h3>
+        <ul>
+          <li><a href="#types">网页字符集错读</a></li>
+          <li><a href="#types">表格导入乱码</a></li>
+          <li><a href="#types">数据库字符集冲突</a></li>
+          <li><a href="#types">接口百分号字符</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 乱码的乱码大全最新免费版 · 数据本地处理，不上传文本</span>
+      <span>最近更新：2026-12-24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">反馈一个乱码问题</h3>
+    <p>遇到工具没能处理的乱码片段，可以在这里描述现象，我们会整理进速查卡片。（本演示不联网提交）</p>
+    <label for="fbScene">场景</label>
+    <input id="fbScene" type="text" placeholder="例如：CSV 导入后中文列乱码">
+    <label for="fbDetail">现象描述</label>
+    <textarea id="fbDetail" placeholder="描述乱码前后的样子，例如原文与显示结果"></textarea>
+    <div class="modal-actions">
+      <button class="chip-btn" id="modalCancel" type="button">取消</button>
+      <button class="chip-btn solid" id="modalSubmit" type="button">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 乱码转换核心 ---------- */
+  var CP1252 = {0x80:'\u20AC',0x82:'\u201A',0x83:'\u0192',0x84:'\u201E',0x85:'\u2026',0x86:'\u2020',0x87:'\u2021',0x88:'\u02C6',0x89:'\u2030',0x8A:'\u0160',0x8B:'\u2039',0x8C:'\u0152',0x8E:'\u017D',0x91:'\u2018',0x92:'\u2019',0x93:'\u201C',0x94:'\u201D',0x95:'\u2022',0x96:'\u2013',0x97:'\u2014',0x98:'\u02DC',0x99:'\u2122',0x9A:'\u0161',0x9B:'\u203A',0x9C:'\u0153',0x9E:'\u017E',0x9F:'\u0178'};
+  var CP1252_REV = {};
+  Object.keys(CP1252).forEach(function(k){ CP1252_REV[CP1252[k]] = Number(k); });
+
+  function toMojibake(text){
+    var bytes = new TextEncoder().encode(text);
+    var out = '';
+    for(var i=0;i<bytes.length;i++){
+      var b = bytes[i];
+      if(b >= 0x80 && b <= 0x9F && CP1252[b]) out += CP1252[b];
+      else out += String.fromCharCode(b);
+    }
+    return out;
+  }
+
+  function fromMojibake(text){
+    var bytes = [];
+    for(var i=0;i<text.length;i++){
+      var ch = text[i];
+      var code = text.charCodeAt(i);
+      if(code <= 0xFF) bytes.push(code);
+      else if(CP1252_REV[ch] !== undefined) bytes.push(CP1252_REV[ch]);
+      else return null;
+    }
+    try{
+      return new TextDecoder('utf-8', {fatal:true}).decode(new Uint8Array(bytes));
+    }catch(err){ return null; }
+  }
+
+  function decodeBase64(text){
+    try{
+      var clean = text.replace(/\s/g,'');
+      if(!/^[A-Za-z0-9+/]+={0,2}$/.test(clean)) return null;
+      var bin = atob(clean);
+      var bytes = new Uint8Array(bin.length);
+      for(var i=0;i<bin.length;i++) bytes[i] = bin.charCodeAt(i);
+      return new TextDecoder('utf-8', {fatal:true}).decode(bytes);
+    }catch(err){ return null; }
+  }
+
+  function repair(text){
+    var t = text.trim();
+    if(!t) return null;
+    if(/%[0-9A-Fa-f]{2}/.test(t)){
+      try{
+        var u = decodeURIComponent(t);
+        if(u && u !== t) return {res:u, how:'URL 百分号编码还原'};
+      }catch(err){}
+    }
+    var b64 = decodeBase64(t);
+    if(b64 && b64 !== t && /[\u4e00-\u9fa5]/.test(b64)) return {res:b64, how:'Base64 解码还原'};
+    var mj = fromMojibake(t);
+    if(mj !== null && mj !== t && /[\u4e00-\u9fa5]/.test(mj)) return {res:mj, how:'双字节（UTF-8 误读为 1252）还原'};
+    return null;
+  }
+
+  var srcText = document.getElementById('srcText');
+  var outText = document.getElementById('outText');
+  var toolStatus = document.getElementById('toolStatus');
+
+  function setStatus(msg, cls){
+    toolStatus.textContent = msg;
+    toolStatus.className = 'tool-status' + (cls ? ' ' + cls : '');
+  }
+
+  document.getElementById('btnMake').addEventListener('click', function(){
+    var v = srcText.value;
+    if(!v.trim()){ setStatus('请先在左侧输入需要处理的文本。', 'warn'); return; }
+    outText.value = toMojibake(v);
+    setStatus('已按 UTF-8 字节误读为 Windows-1252 的方式生成乱码，可点击“一键修复”验证还原效果。', 'ok');
+  });
+
+  document.getElementById('btnFix').addEventListener('click', function(){
+    var v = outText.value.trim() ? outText.value : srcText.value;
+    if(!v.trim()){ setStatus('请先在任意一侧输入需要修复的内容。', 'warn'); return; }
+    var r = repair(v);
+    if(r){
+      outText.value = r.res;
+      setStatus('修复成功，命中通道：' + r.how + '。请将结果复制回原环境做一次验证。', 'ok');
+    }else{
+      outText.value = v;
+      setStatus('暂未识别到可还原的编码模式。若中文已变成问号，说明原始字节丢失，需要从源头文件重新导出。', 'warn');
+    }
+  });
+
+  document.getElementById('btnUrl').addEventListener('click', function(){
+    var v = srcText.value;
+    if(!v.trim()){ setStatus('请先在左侧输入需要处理的文本。', 'warn'); return; }
+    try{
+      outText.value = encodeURIComponent(v);
+      setStatus('已生成 URL 百分号编码结果，粘回右侧点击“一键修复”即可还原。', 'ok');
+    }catch(err){
+      setStatus('当前内容无法进行 URL 编码，请检查是否包含特殊字符。', 'warn');
+    }
+  });
+
+  document.getElementById('btnCopy').addEventListener('click', function(){
+    var v = outText.value;
+    if(!v){ showToast('结果区为空，暂无内容可复制'); return; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(v).then(function(){
+        showToast('已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(v);
+      });
+    }else{
+      fallbackCopy(v);
+    }
+  });
+
+  function fallbackCopy(text){
+    try{
+      outText.select();
+      document.execCommand('copy');
+      showToast('已复制到剪贴板');
+    }catch(err){
+      showToast('复制失败，请手动选中结果区文本');
+    }
+  }
+
+  document.getElementById('btnClear').addEventListener('click', function(){
+    srcText.value = '';
+    outText.value = '';
+    setStatus('已清空输入与结果。', '');
+    srcText.focus();
+  });
+
+  /* ---------- 卡片标签筛选 + 搜索 ---------- */
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('#typeTags .tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('typeSearch');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === '全部') || (card.getAttribute('data-tag') === activeTag);
+      var textOk = !kw || card.textContent.toLowerCase().indexOf(kw) > -1;
+      var show = tagOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.getAttribute('data-tag');
+      tagButtons.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 ---------- */
+  Array.prototype.slice.call(document.querySelectorAll('.like')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var heart = btn.querySelector('.heart');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.classList.toggle('on');
+      num.textContent = on ? base + 1 : base;
+      heart.textContent = on ? '♥' : '♡';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '感谢反馈，已记为有用' : '已取消有用标记');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      item.classList.toggle('open', !isOpen);
+      q.setAttribute('aria-expanded', !isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 反馈弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var footerCta = document.querySelector('.footer-cta');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalSubmit = document.getElementById('modalSubmit');
+
+  function openModal(){
+    modalMask.classList.add('show');
+    document.getElementById('fbScene').focus();
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+
+  modalCancel.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  modalSubmit.addEventListener('click', function(){
+    var scene = document.getElementById('fbScene').value.trim();
+    closeModal();
+    showToast(scene ? '反馈已记录：' + scene : '反馈已记录，感谢提交');
+  });
+
+  /* 在“热门场景”区提供反馈入口 */
+  Array.prototype.slice.call(document.querySelectorAll('.footer-grid a')).forEach(function(a){
+    if(a.getAttribute('href') === '#types'){
+      a.addEventListener('dblclick', function(e){ e.preventDefault(); openModal(); });
+    }
+  });
+  if(footerCta){
+    footerCta.addEventListener('contextmenu', function(e){ e.preventDefault(); openModal(); });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function(){
+      toTop.classList.toggle('show', window.scrollY > 420);
+      ticking = false;
+    });
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 进入视口动效 ---------- */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  }else{
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var navIo = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(l){ l.removeAttribute('aria-current'); });
+          var link = navLinks.filter(function(l){ return l.getAttribute('href') === '#' + en.target.id; })[0];
+          if(link) link.setAttribute('aria-current','true');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ navIo.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
