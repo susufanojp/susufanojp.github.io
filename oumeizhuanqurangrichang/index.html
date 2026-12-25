@@ -1,0 +1,706 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧美专区_欧美精选好物推荐_欧美风格生活美学</title>
+<meta name="description" content="欧美专区汇聚欧美风格精选好物与生活灵感，涵盖家居美学、时尚穿搭、香氛护理与品牌解析，助你打造自信优雅的欧美生活方式。">
+<style>
+:root{
+  --brand:#1f4e5f;
+  --brand-dark:#12333f;
+  --brand-light:#2d7a8c;
+  --accent:#c9772f;
+  --accent-soft:#f2e3d2;
+  --ink:#1d2b33;
+  --muted:#5b6c76;
+  --line:#dde5e9;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,51,63,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .3vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.container{width:min(1180px,92%);margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* ===== header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-light),var(--accent));
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1.05rem;color:var(--brand-dark);
+}
+.nav-links{
+  display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0;
+}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.92rem;color:var(--muted);transition:.22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--accent-soft);color:var(--brand-dark)}
+.nav-links a.active{background:var(--brand);color:#fff}
+
+/* ===== hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 55%,var(--brand-light));
+  color:#eaf4f6;padding:clamp(3rem,7vw,6rem) 0 clamp(3.5rem,8vw,6.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% auto;
+  width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(201,119,47,.35),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+  position:relative;z-index:1;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.22;margin:.4rem 0 1rem;
+  letter-spacing:.02em;
+}
+.hero p{color:#cde0e5;max-width:46ch;margin:0 0 1.6rem}
+.badge{
+  display:inline-block;padding:.25rem .85rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#ae6424;transform:translateY(-2px);box-shadow:0 10px 22px rgba(174,100,36,.35)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-card{
+  border-radius:24px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28);
+  transform:rotate(1.2deg);
+}
+.hero-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* ===== sections ===== */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0}
+.section-head{max-width:60ch;margin-bottom:2rem}
+.section-head .eyebrow{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.5rem,3vw,2.1rem);margin:.35rem 0 .7rem;color:var(--brand-dark);line-height:1.3;
+}
+.section-head p{margin:0;color:var(--muted)}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ===== filter + grid ===== */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.8rem;
+}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--muted);font-size:.88rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem}
+.search-box input{
+  padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.9rem;width:min(220px,60vw);background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-light)}
+.grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem;
+}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 6px rgba(18,51,63,.05);
+  transition:transform .28s,box-shadow .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;color:var(--brand-dark)}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.tag{
+  align-self:flex-start;font-size:.72rem;letter-spacing:.08em;padding:.18rem .6rem;
+  border-radius:6px;background:var(--accent-soft);color:#8a5220;font-weight:600;
+}
+.card-actions{margin-top:auto;display:flex;gap:.5rem;padding-top:.4rem}
+.mini-btn{
+  flex:1;padding:.42rem .5rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;font-size:.82rem;color:var(--muted);transition:.2s;white-space:nowrap;
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.mini-btn.liked{background:#fdeee4;border-color:var(--accent);color:#a35a1c}
+.mini-btn.saved{background:#e7f2f5;border-color:var(--brand-light);color:var(--brand-dark)}
+
+/* ===== feature layout ===== */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.feature.reverse .feature-media{order:2}
+.feature-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.feature h2{font-size:clamp(1.4rem,2.8vw,2rem);color:var(--brand-dark);margin:.3rem 0 .9rem}
+.feature p{color:var(--muted);margin:0 0 1rem}
+.stat-row{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* ===== list / steps ===== */
+.steps{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;
+}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;position:relative;transition:.25s;
+}
+.step:hover{border-color:var(--brand-light);box-shadow:var(--shadow)}
+.step .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2rem;height:2rem;border-radius:50%;background:var(--brand);color:#fff;
+  font-weight:700;font-size:.9rem;margin-bottom:.7rem;
+}
+.step h3{font-size:1rem;margin:0 0 .45rem;color:var(--brand-dark)}
+.step p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* ===== faq ===== */
+.faq-list{display:flex;flex-direction:column;gap:.8rem;max-width:860px}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .icon{color:var(--accent);font-size:1.2rem;transition:transform .25s;flex:none}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+  padding:0 1.1rem;color:var(--muted);font-size:.9rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+
+/* ===== footer ===== */
+.site-footer{
+  background:var(--brand-dark);color:#c6d8dd;padding:3rem 0 1.6rem;margin-top:0;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{margin:0 0 .6rem;font-size:.88rem;color:#9fb8bf}
+.site-footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.45rem}
+.site-footer a{font-size:.88rem;color:#b7ccd2;transition:.2s}
+.site-footer a:hover{color:#fff}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.8rem;color:#8ea7ae;text-align:center;
+}
+
+/* ===== toast + top button ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:100;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;z-index:90;
+  box-shadow:0 8px 20px rgba(18,51,63,.35);opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+
+/* ===== responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-card{transform:none}
+  .feature{grid-template-columns:1fr}
+  .feature.reverse .feature-media{order:0}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem .9rem .9rem;display:none;
+    box-shadow:0 14px 26px rgba(18,51,63,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .6rem;border-radius:10px}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .stat-row{gap:1.2rem}
+}
+@media (max-width:480px){
+  .btn{padding:.65rem 1.15rem;font-size:.88rem}
+  .grid{grid-template-columns:1fr}
+  .card-actions{flex-direction:column}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"欧美专区",
+  "url":"https://example.com/oumei-zhuanqu",
+  "description":"欧美专区汇聚欧美风格精选好物与生活灵感，涵盖家居美学、时尚穿搭、香氛护理与品牌解析。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"欧美专区",
+    "brand":"欧美专区"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="#top">欧美专区</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#picks">精选好物</a></li>
+        <li><a href="#style">风格解析</a></li>
+        <li><a href="#guide">选购指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">EUROPE &amp; AMERICA SELECT</span>
+        <h1>欧美专区：让日常拥有从容的欧美生活质感</h1>
+        <p>从客厅一角的香氛与织物，到通勤衣橱里的基础款剪裁，欧美专区以克制的选品逻辑，整理值得长期使用的欧美风格好物与搭配思路。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">浏览精选好物</a>
+          <a class="btn btn-ghost" href="#style">查看风格解析</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=70" alt="欧美专区推荐的现代简约客厅软装与沙发一角" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="picks" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Curated Picks</span>
+        <h2>欧美专区精选好物：按生活场景挑选</h2>
+        <p>选择标签或输入关键词，快速筛出与当前生活场景匹配的欧美风格单品。每一件都围绕材质、耐用度与日常实用性做了取舍。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="home">家居美学</button>
+        <button class="chip" data-filter="fashion">时尚穿搭</button>
+        <button class="chip" data-filter="scent">香氛护理</button>
+        <button class="chip" data-filter="brand">品牌解析</button>
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px;">搜索欧美专区好物</label>
+          <input type="search" id="searchInput" placeholder="搜索好物，如：羊毛、香氛">
+        </div>
+      </div>
+
+      <div class="grid" id="pickGrid">
+        <article class="card" data-cat="home" data-key="羊毛 毯子 家居 织物">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=70" alt="欧美专区家居美学推荐的手工羊毛毯与木质边几" loading="lazy">
+          <div class="card-body">
+            <span class="tag">家居美学</span>
+            <h3>手工羊毛盖毯</h3>
+            <p>北欧美学的低饱和配色，适合搭在沙发或床尾，秋冬季节的触感温润不闷。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn">♡ 点赞</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fashion" data-key="风衣 通勤 剪裁 穿搭 基础款">
+          <img src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=700&q=70" alt="欧美专区时尚穿搭推荐的卡其色风衣通勤造型" loading="lazy">
+          <div class="card-body">
+            <span class="tag">时尚穿搭</span>
+            <h3>经典剪裁双排扣风衣</h3>
+            <p>肩线利落、衣长过膝，通勤与周末都能穿，是欧美衣橱里耐看的基础单品。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn">♡ 点赞</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="scent" data-key="香氛 蜡烛 木质 护理 香薰">
+          <img src="https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=700&q=70" alt="欧美专区香氛护理推荐的木质调香薰蜡烛与玻璃杯" loading="lazy">
+          <div class="card-body">
+            <span class="tag">香氛护理</span>
+            <h3>雪松木质调香薰蜡烛</h3>
+            <p>点燃后前调清透、尾调沉稳，适合书房与晚间放松时段，营造克制的氛围。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn">♡ 点赞</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand" data-key="品牌 护肤 成分 解析 欧美">
+          <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=700&q=70" alt="欧美专区品牌解析栏目中的护肤精简配方产品陈列" loading="lazy">
+          <div class="card-body">
+            <span class="tag">品牌解析</span>
+            <h3>极简配方护理三件套</h3>
+            <p>从洁面到保湿只保留必要成分，思路清晰，适合追求稳定肤感的使用者。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn">♡ 点赞</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home" data-key="陶瓷 餐盘 餐桌 家居 北欧">
+          <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=700&q=70" alt="欧美专区家居美学推荐的哑光陶瓷餐盘与餐桌布置" loading="lazy">
+          <div class="card-body">
+            <span class="tag">家居美学</span>
+            <h3>哑光釉面陶瓷餐盘组</h3>
+            <p>手作感的细微色差让餐桌不显刻板，可入烤箱的设计也方便日常热菜。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn">♡ 点赞</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fashion" data-key="牛仔 复古 基础款 穿搭 欧美">
+          <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=700&q=70" alt="欧美专区时尚穿搭推荐的直筒复古牛仔裤细节" loading="lazy">
+          <div class="card-body">
+            <span class="tag">时尚穿搭</span>
+            <h3>复古水洗直筒牛仔裤</h3>
+            <p>中腰直筒版型修饰腿型，水洗层次自然，和风衣、针织都能顺畅衔接。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn">♡ 点赞</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="style">
+    <div class="container feature">
+      <div class="feature-media">
+        <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=70" alt="欧美专区风格解析中展示的柔和光线客厅与布艺沙发" loading="lazy">
+      </div>
+      <div>
+        <span class="eyebrow">Style Notes</span>
+        <h2>欧美风格的核心，是耐看而非喧哗</h2>
+        <p>欧美专区在整理风格脉络时发现，真正被长期保留的家居与穿搭，往往具备三个共通的取向：清晰的线条、克制的色彩、以及经得起使用痕迹的材质。它们不追求一次性的视觉冲击，而是让空间和人在时间里慢慢磨合。</p>
+        <p>因此，这里更愿意推荐可以互相搭配的单品，而不是孤立的爆款。一件驼色大衣、一只素色陶盘、一瓶木质香氛，放在一起时彼此衬托，分开时也各自成立。</p>
+        <div class="stat-row">
+          <div class="stat"><strong>6</strong><span>覆盖生活场景</span></div>
+          <div class="stat"><strong>12+</strong><span>可持续复购品类</span></div>
+          <div class="stat"><strong>3</strong><span>选品筛选维度</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg">
+    <div class="container feature reverse">
+      <div class="feature-media">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=70" alt="欧美专区推荐的欧美街头穿搭与包袋细节" loading="lazy">
+      </div>
+      <div>
+        <span class="eyebrow">Everyday Wardrobe</span>
+        <h2>从一件基础款开始搭建衣橱</h2>
+        <p>很多人认为欧美穿搭依赖身材与预算，其实更关键的是比例与层次。欧美专区建议先确立两到三种主色，再围绕它们补充单品，这样早晨选择时几乎不需要犹豫。</p>
+        <p>面料方面，羊毛、棉麻与真丝混纺是值得优先考虑的方向。它们在不同季节都能提供稳定的垂坠感和透气性，也让衣服在多次穿着后依然保持轮廓。配饰则尽量收敛，一两件金属色或皮革小物足以完成点缀。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Buying Guide</span>
+        <h2>欧美专区选购指南：四步找到合适的那一件</h2>
+        <p>面对琳琅满目的选项，用固定的判断顺序，比反复比较价格更有效。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="num">1</span>
+          <h3>先定场景</h3>
+          <p>明确是居家、通勤还是社交场合使用，场景决定了材质与配色的大方向。</p>
+        </div>
+        <div class="step">
+          <span class="num">2</span>
+          <h3>再看材质</h3>
+          <p>关注克重、织法与成分表，耐洗耐用的材质往往在长期使用中更省心。</p>
+        </div>
+        <div class="step">
+          <span class="num">3</span>
+          <h3>核对尺寸</h3>
+          <p>家居类留意摆放空间与承重，服饰类以肩宽、衣长为主要参考维度。</p>
+        </div>
+        <div class="step">
+          <span class="num">4</span>
+          <h3>考虑搭配</h3>
+          <p>判断它能否与已有单品互相组合，避免买回后找不到使用位置。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Home &amp; Scent</span>
+        <h2>家居与香氛：让空间有记忆点</h2>
+        <p>欧美专区把家居与香氛放在同一组语境里，因为氛围往往由多件小物共同完成。</p>
+      </div>
+      <p>客厅可以从一块质感明确的盖毯和一只低矮边几开始，暖光落地灯放在沙发斜侧，光线会柔化整个角落。餐厅则适合选择哑光釉面的餐具，能在自然光下呈现细腻的层次。至于香氛，木质调和草本调各有适用时段：前者适合晚间与阅读，后者更适合白天与工作空间。欧美专区提醒，同一空间不必同时点燃多种香型，留出层次才不会让气味互相干扰。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于欧美专区的常见问答</h2>
+        <p>整理读者最常提出的问题，帮助你在浏览和选择时更快做出判断。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>欧美专区的选品标准是什么？</span>
+            <span class="icon">＋</span>
+          </button>
+          <div class="faq-a">主要看三个方面：材质的实际耐用度、配色是否容易与其他单品搭配、以及使用场景是否清晰。只有在这三点都成立时，单品才会进入推荐列表。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>没有欧美风格经验，从哪里开始比较好？</span>
+            <span class="icon">＋</span>
+          </button>
+          <div class="faq-a">建议从一件基础款开始，例如素色风衣或哑光陶盘。先让空间或衣橱出现一个稳定的视觉锚点，再逐步补充配件与香氛，节奏会更从容。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>收藏和点赞的内容会保存在本地吗？</span>
+            <span class="icon">＋</span>
+          </button>
+          <div class="faq-a">页面上的点赞与收藏状态会在当前浏览过程中即时显示，方便你在同一屏内快速标记感兴趣的单品。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>香氛产品应该怎样选择浓度？</span>
+            <span class="icon">＋</span>
+          </button>
+          <div class="faq-a">小面积空间适合低浓度、扩散柔和的香型；客厅或开放式空间可以选择木质调或草本调，香气层次更稳定，也不容易产生压迫感。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>欧美专区</h3>
+      <p>欧美专区聚焦欧美风格的生活美学，以克制选品与清晰解析，陪伴你构建耐看的家居与衣橱。</p>
+      <p>内容围绕真实使用场景整理，帮助你用更少的单品完成更完整的风格表达。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#picks">欧美专区精选好物</a></li>
+        <li><a href="#style">欧美风格解析</a></li>
+        <li><a href="#guide">欧美专区选购指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>热门关键词</h3>
+      <ul>
+        <li><a href="#picks">欧美家居美学</a></li>
+        <li><a href="#picks">欧美时尚穿搭</a></li>
+        <li><a href="#picks">香氛护理推荐</a></li>
+        <li><a href="#picks">欧美品牌解析</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container copyright">© 2026 欧美专区 保留所有权利 · 内容仅作风格参考与选购思路交流</div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 标签筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#pickGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catMatch = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.textContent + ' ' + (card.dataset.key || '')).toLowerCase();
+      var kwMatch = !kw || text.indexOf(kw) !== -1;
+      var show = catMatch && kwMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      showToast('没有匹配的欧美专区好物，试试其他关键词');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞 / 收藏状态切换
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+    var liked = false, saved = false, likeCount = 12 + Math.floor(Math.random()*40);
+
+    likeBtn.addEventListener('click', function(){
+      liked = !liked;
+      likeCount += liked ? 1 : -1;
+      likeBtn.classList.toggle('liked', liked);
+      likeBtn.textContent = (liked ? '♥ ' : '♡ ') + likeCount;
+      showToast(liked ? '已点赞，喜欢就多看两眼' : '已取消点赞');
+    });
+    likeBtn.textContent = '♡ ' + likeCount;
+
+    saveBtn.addEventListener('click', function(){
+      saved = !saved;
+      saveBtn.classList.toggle('saved', saved);
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // FAQ 展开折迭
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部 + 显示状态
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航高亮（滚动观察）
+  var sections = ['top','picks','style','guide','faq'].map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navAnchors.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
